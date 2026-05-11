@@ -1,36 +1,12 @@
 [gd_scene format=3 uid="uid://bw8fl77ob6l0r"]
 
-[ext_resource type="Script" uid="uid://c4ghtd48760qd" path="res://scripts/BattleManager.cs" id="1_b0kse"]
-[ext_resource type="Script" uid="uid://o3n0yfh7nkcf" path="res://scripts/BatthleBar.cs" id="2_w1wvs"]
-[ext_resource type="Script" uid="uid://dg5mskpuqmhc7" path="res://scripts/BattleSetup.cs" id="3_b0kse"]
+[ext_resource type="Script" uid="uid://c4ghtd48760qd" path="res://scripts/biz/BattleBiz/BattleManager.cs" id="3_b0kse"]
+[ext_resource type="Script" uid="uid://brdnwweesc41g" path="res://scripts/biz/BattleBiz/BattleSetup.cs" id="3_w1wvs"]
 
 [node name="Main" type="Node2D" unique_id=81110729]
-script = ExtResource("1_b0kse")
 
-[node name="BattleBar" type="CanvasLayer" parent="." unique_id=923577886]
-script = ExtResource("2_w1wvs")
-
-[node name="BarBg" type="TextureRect" parent="BattleBar" unique_id=1208508501]
-modulate = Color(0.050980393, 1, 1, 1)
-offset_right = 300.0
-offset_bottom = 40.0
-
-[node name="BarFill" type="TextureRect" parent="BattleBar/BarBg" unique_id=953469621]
-modulate = Color(1, 0.2627451, 1, 1)
-layout_mode = 0
-offset_right = 300.0
-offset_bottom = 40.0
-
-[node name="UnitsContainer" type="HBoxContainer" parent="BattleBar/BarBg" unique_id=1260991807]
-layout_mode = 0
-offset_right = 300.0
-offset_bottom = 40.0
-
-[node name="BattleSetup" type="Node2D" parent="." unique_id=2128109227]
+[node name="BattleManager" type="Node2D" parent="." unique_id=1612794915]
 script = ExtResource("3_b0kse")
 
-[node name="BattleCharRoot" type="Node2D" parent="." unique_id=2119980871]
-
-[node name="characterCharUI" type="Node2D" parent="BattleCharRoot" unique_id=1457237231]
-
-[node name="enemyCharUI" type="Node2D" parent="BattleCharRoot" unique_id=43151590]
+[node name="BattleSetup" type="Node2D" parent="." unique_id=2128109227]
+script = ExtResource("3_w1wvs")

@@ -15,10 +15,6 @@ run/main_scene="uid://bw8fl77ob6l0r"
 config/features=PackedStringArray("4.6", "C#", "Mobile")
 config/icon="res://icon.svg"
 
-[autoload]
-
-BattleManager="*uid://c4ghtd48760qd"
-
 [dotnet]
 
 project/assembly_name="新建游戏项目"
