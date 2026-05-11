@@ -1,0 +1,45 @@
+
+# 根场景 Main.tscn （设为启动场景）
+Main (Node2D)
+├─ 【全局逻辑层】纯逻辑、不渲染
+│  ├─ BattleManager (Node)   👈 AutoLoad自动加载 / 跑条核心管理器
+│  └─ BattleLogic (Node)     👈 战斗规则、伤害计算、Buff管理
+│
+├─ 【战斗队伍层】角色/敌人容器
+│  ├─ PlayerTeam (Node2D)
+│  │  ├─ Hero1 (Node2D)
+│  │  ├─ Hero2 (Node2D)
+│  │  └─ Hero3 (Node2D)
+│  └─ EnemyTeam (Node2D)
+│     ├─ Enemy1 (Node2D)
+│     ├─ Enemy2 (Node2D)
+│     └─ Enemy3 (Node2D)
+│
+├─ 【顶部行动条UI层】星穹跑条主界面
+│  └─ BattleBarUI (CanvasLayer) 👈 UI永远置顶，不受相机影响
+│     ├─ BarBg (TextureRect)         # 行动条底图
+│     ├─ BarFill (ColorRect)         # 跑条进度填充条
+│     ├─ BarLine (TextureRect)       # 行动条分割线装饰
+│     └─ AvatarContainer (HBoxContainer)  # 动态生成角色头像
+│
+├─ 【中间战斗表现层】角色立绘+动画
+│  └─ BattleCharRoot (Node2D)
+│     ├─ PlayerCharUI (Control)
+│     └─ EnemyCharUI (Control)
+│
+├─ 【底部卡牌操作UI层】出牌、技能面板
+│  └─ CardUI Root (CanvasLayer)
+│     ├─ CardPanel (Panel)
+│     ├─ SkillBtn1 (Button)
+│     ├─ SkillBtn2 (Button)
+│     └─ EndTurnBtn (Button)
+│
+├─ 【弹窗提示层】伤害数字、回合提示
+│  └─ TipLayer (CanvasLayer)
+│     ├─ DamageLabelRoot (Node)
+│     └─ NoticeLabel (Label)
+│
+└─ 【公用功能节点】全局通用
+   ├─ AnimationPlayer (AnimationPlayer)  # UI弹窗、进场动画
+   ├─ Timer (Timer)                     # 回合延迟、动作间隔
+   └─ AudioMgr (Node)                   # 音效/音乐管理

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ddb8pqexhxchi"]
+
+[ext_resource type="Script" uid="uid://o77qupxr0kcf" path="res://scripts/models/cards/Character.cs" id="1_k8rrn"]
+[ext_resource type="Texture2D" uid="uid://2s00dmv6rjqr" path="res://art/白厄.png" id="2_d7vt2"]
+
+[node name="character" type="Area2D" unique_id=1601595340]
+script = ExtResource("1_k8rrn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2002661582]
+position = Vector2(90, 120)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_d7vt2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1642154605]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1933770052]
+
+[node name="healthBar" type="ProgressBar" parent="." unique_id=2015998163]
+modulate = Color(0.913036, 0, 0.19838393, 1)
+offset_top = 234.0
+offset_right = 179.0
+offset_bottom = 261.0
